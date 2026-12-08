@@ -3,61 +3,39 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Add Book - Library Management System</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
-<link rel="stylesheet" href="styles.css">
 <body>
-     <header>
+    <header>
         <h1>Library Management System</h1>
     </header>
     <nav>
-    <a onclick="window.location.href='Addbook.html'">Add Book</a>
-    <a onclick="window.location.href='Borrow.html'">Borrow Book</a>
-    <a onclick="window.location.href='Return.html'">Return Book</a>
-    <a onclick="window.location.href='Admin.html'">Admin Panel</a>
-    </nav>
-
+        <a onclick="window.location.href='Addbook.html'">Add Book</a>
+        <a onclick="window.location.href='Availablebook.html'">Available Books</a>
+        <a onclick="window.location.href='Borrow.html'">Borrow Book</a>
+        <a onclick="window.location.href='Return.html'">Return Book</a>
     </nav>
     <div class="container">
         <h2>Add New Book</h2>
         <div class="form-group">
             <label for="title">Title:</label>
-            <input type="text" id="title">
+            <input type="text" id="title" placeholder="Enter the title">
         </div>
         <div class="form-group">
             <label for="author">Author:</label>
-            <input type="text" id="author">
+            <input type="text" id="author" placeholder="Enter the Author">
         </div>
         <div class="form-group">
             <label for="genre">Genre:</label>
-            <input type="text" id="genre">
+            <input type="text" id="genre" placeholder="Enter the genre">
         </div>
         <div class="form-group">
             <label for="quantity">Quantity:</label>
-            <input type="number" id="quantity">
+            <input type="number" id="quantity" min="1" placeholder="Enter the quantity">
         </div>
         <button class="btn" onclick="addBook()">Add Book</button>
     </div>
-
-    <div class="container">
-        <h2>Available Books</h2>
-        <input type="text" placeholder="Search by title..." id="search" oninput="searchBooks()">
-        <div class="book-list">
-            <table>
-                <thead>
-                    <tr>
-                        <th>Title</th>
-                        <th>Author</th>
-                        <th>Genre</th>
-                        <th>Quantity</th>
-                    </tr>
-                </thead>
-                <tbody id="bookTable">
-                </tbody>
-            </table>
-        </div>
-    </div>
-
     <script src="script.js"></script>
 </body>
 </html>
